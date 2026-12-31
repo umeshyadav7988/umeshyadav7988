@@ -71,8 +71,10 @@ Real-time face-mask detection with a Flask interface for image testing.
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=umeshyadav7988&amp;show_icons=true&amp;hide_border=true&amp;theme=transparent&amp;title_color=0D9488&amp;icon_color=0D9488" alt="GitHub statistics"/>
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=umeshyadav7988&amp;layout=compact&amp;hide_border=true&amp;theme=transparent&amp;title_color=0D9488" alt="Top languages"/>
+<img width="49%" src="./assets/overview.svg" alt="Public repository statistics"/>
+<img width="49%" src="./assets/languages.svg" alt="Public repository language breakdown"/>
+
+<sub>Public, non-fork repositories · refreshed daily after the first workflow run</sub>
 
 <img width="90%" src="https://github-readme-activity-graph.vercel.app/graph?username=umeshyadav7988&amp;theme=github-compact&amp;hide_border=true&amp;area=true" alt="GitHub activity graph"/>
 
